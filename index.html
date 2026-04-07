@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sorry Komal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-grid"></div>
+
+    <main class="page">
+      <section class="hero reveal">
+        <p class="tag">A message for sister</p>
+        <h1>Komal, I am truly sorry.</h1>
+        <p class="subtitle">
+          You are not just my sister, you are one of the most precious people in my life. I hurt you,
+          and I want to make it right.
+        </p>
+        <button id="forgiveBtn" class="forgive-btn">Tap if you can forgive me</button>
+      </section>
+
+      <section class="slider-section reveal">
+        <div class="section-head">
+          <h2>What I want to say</h2>
+          <p>Every word is from the heart.</p>
+        </div>
+
+        <div class="slider" aria-live="polite">
+          <article class="slide active">
+            <h3>I made a mistake</h3>
+            <p>I know my words and actions were wrong. You did not deserve that from me.</p>
+          </article>
+          <article class="slide">
+            <h3>You matter to me</h3>
+            <p>
+              You have always stood by me. Your love and support mean more than I can ever explain.
+            </p>
+          </article>
+          <article class="slide">
+            <h3>I want to do better</h3>
+            <p>I promise to listen more, speak gently, and respect your feelings every single time.</p>
+          </article>
+          <article class="slide">
+            <h3>Please forgive me, Komal</h3>
+            <p>I am sorry, truly and deeply. I love you, sis.</p>
+          </article>
+        </div>
+
+        <div class="controls">
+          <button id="prevBtn" class="nav-btn" aria-label="Previous message">Previous</button>
+          <div id="dots" class="dots" aria-label="Slide indicators"></div>
+          <button id="nextBtn" class="nav-btn" aria-label="Next message">Next</button>
+        </div>
+      </section>
+
+      <section class="memory-card reveal">
+        <h2>One Promise</h2>
+        <p>
+          I cannot change what happened, but I can change how I behave from today onward. I choose
+          kindness, patience, and respect with you.
+        </p>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite">
+      Thank you, Komal. I will prove it with my actions.
+    </div>
+
+    <div id="photoModal" class="photo-modal" aria-hidden="true">
+      <div id="photoBackdrop" class="photo-backdrop"></div>
+      <section class="photo-dialog" role="dialog" aria-modal="true" aria-label="Memories with Komal">
+        <button id="closePhotoModal" class="close-photo" aria-label="Close photos">Close</button>
+        <h2>Komal, you are special to me</h2>
+        <p>These memories mean everything. I am sorry and I love you, sis.</p>
+        <div class="photo-grid">
+          <figure class="photo-card">
+            <img src="images/komal-portrait.jpg" alt="Komal smiling outdoors" loading="lazy" />
+          </figure>
+        </div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
